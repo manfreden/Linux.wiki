@@ -1,0 +1,41 @@
+shutdown låter användaren stänga av systemet på ett säkert sätt
+ls De ls innehållet i en katalog i produktionen.
+ls -la lista format inklusive dolda filer 
+ls -LRa
+cd byta katalog 
+passwd ändra lösenord för användare
+more visa en fils innehåll i ett rullbart fönster
+cat visa en fils innehåll i terminalfönstret
+echo flytta data i text till en fil 
+history visar alla kommandon som du har använt 
+mkdir skapa kataloger
+cp Den cp kommando används för att kopiera filer och kataloger
+mv  flytta en fil från en katalog till en annan, eller byta namn på den.
+rm kan du ta bort filer och / eller kataloger.
+find låter dig söka efter filer i en katalog samt dess underkataloger.
+df visar filsystemet diskutrymme i produktionen.
+fg återupptar det senaste arbetet
+bg sätta jobbet i bakgrunden 
+job visar alla pågående jobb
+nano är i grunden ett filter för sökning via text en skärm i taget.
+sudo Den sudo kommando kan en tillåten användare köra ett kommando som en annan användare
+apt search install update upgrade
+apt-get utför installationer, paket sökningar, uppdateringar
+top visar en lista över Linux processer 
+kill hjälper användaren att döda en process genom att skicka TERM signal till det
+killall kommandot kan du döda en process med namn. 
+uptime berättar hur länge systemet har varit igång
+ln används för att skapa länkar mellan filer.
+ln -s 
+man låter dig komma åt referenshandboken för kommandon, program / verktyg, samt funktioner.
+mount
+ifconfig ger dig möjligheten att konfigurera nätverksgränssnitt.
+dhclient
+tasksel
+lynx
+htop
+grep 
+adduser
+addgroup
+su
+usermod
