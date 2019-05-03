@@ -2,7 +2,7 @@ shutdownlåter användaren stänga av systemet på ett säkert sätt.
 
 ls De ls innehållet i en katalog i produktionen.
 ls -la lista format inklusive dolda filer.
-ls -LRa
+ls -LRa gör en snabbsökning av en katalog och dess underkataloger.
 
 cd byta katalog.
 
