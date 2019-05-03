@@ -1,26 +1,26 @@
-shutdown låter användaren stänga av systemet på ett säkert sätt
+shutdownlåter användaren stänga av systemet på ett säkert sätt.
 
 ls De ls innehållet i en katalog i produktionen.
-ls -la lista format inklusive dolda filer 
+ls -la lista format inklusive dolda filer.
 ls -LRa
 
-cd byta katalog
+cd byta katalog.
 
-passwd ändra lösenord för användare
+passwd ändra lösenord för användare.
 
-more visa en fils innehåll i ett rullbart fönster
+more visa en fils innehåll i ett rullbart fönster.
 
-cat visa en fils innehåll i terminalfönstret
+cat visa en fils innehåll i terminalfönstret.
 
-echo flytta data i text till en fil 
+echo flytta data i text till en fil.
 
-history visar alla kommandon som du har använt 
+history visar alla kommandon som du har använt.
 
-mkdir skapa kataloger
+mkdir skapa kataloger.
 
-cp Den cp kommando används för att kopiera filer och kataloger
+cp Den cp kommando används för att kopiera filer och kataloger.
 
-mv  flytta en fil från en katalog till en annan, eller byta namn på den.
+mv flytta en fil från en katalog till en annan, eller byta namn på den.
 
 rm kan du ta bort filer och / eller kataloger.
 
@@ -28,52 +28,48 @@ find låter dig söka efter filer i en katalog samt dess underkataloger.
 
 df visar filsystemet diskutrymme i produktionen.
 
-fg återupptar det senaste arbetet
+fg återupptar det senaste arbetet.
 
-bg sätta jobbet i bakgrunden 
+bg sätta jobbet i bakgrunden.
 
-job visar alla pågående jobb
+job visar alla pågående jobb.
 
 nano är i grunden ett filter för sökning via text en skärm i taget.
 
-sudo kan en tillåten användare köra ett kommando som en annan användare
+sudo kan en tillåten användare köra ett kommando som en annan användare.
 
-apt search install update upgrade
+apt är ett verktyg för att använda apt pakethanteringssystemet installera, uppgradera och ta bort samt utföra hanteringsfunktioner i systemets programvarupaket.
+apt-get utför installationer, paket sökningar, uppdateringar.
 
-apt-get utför installationer, paket sökningar, uppdateringar
+top visar en lista över Linux processer.
 
-top visar en lista över Linux processer 
+kill hjälper användaren att döda en process genom att skicka TERM signal till det.
+killall kommandot kan du döda en process med namn.
 
-kill hjälper användaren att döda en process genom att skicka TERM signal till det
-
-killall kommandot kan du döda en process med namn. 
-
-uptime berättar hur länge systemet har varit igång
+uptime berättar hur länge systemet har varit igång.
 
 ln används för att skapa länkar mellan filer.
-
-ln -s 
+ln -s skapa symboliska länkar istället för hårda länkar.
 
 man låter dig komma åt referenshandboken för kommandon, program / verktyg, samt funktioner.
 
-mount
+mount montera filsystemet som finns på en enhet till en stor trädstruktur.
 
 ifconfig ger dig möjligheten att konfigurera nätverksgränssnitt.
 
-dhclient
+dhclient konfigurerar ett eller flera nätverksgränssnitt.
 
-tasksel
+tasksel klumpar ihop olika paket och installerar dom samtidigt.
 
-lynx
+lynx är en informationsbrowser för www .
 
-htop
+htop är ett verktyg som gör att du kan övervaka systemet i realtid.
 
-grep 
+grep söker efter ett specifikt mönster i en fil (eller filer) och visas i utgångsledningar som innehåller detta mönster.
 
-adduser
+adduser lägger till en användare.
+addgroup lägger till en group.
 
-addgroup
+su låter dig ändra användaridentitet.
 
-su
-
-usermod
+usermod används av admin för att ändra en användares konto inställningar.
