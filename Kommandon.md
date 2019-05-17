@@ -28,11 +28,11 @@ mv =flytta en fil från en katalog till en annan, eller byta namn på den.
 
 rm =kan du ta bort filer eller kataloger.
 
-find låter dig söka efter filer i en katalog samt dess underkataloger.
+find =låter dig söka efter filer i en katalog samt dess underkataloger.
 
-df visar filsystemet diskutrymme i produktionen.
+df =visar filsystemet diskutrymme i produktionen.
 
-fg återupptar det senaste arbetet.
+fg =återupptar det senaste arbetet.
 
 bg sätta jobbet i bakgrunden.
 
