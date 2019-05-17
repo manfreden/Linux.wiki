@@ -77,8 +77,6 @@ htop är ett verktyg som gör att du kan övervaka systemet i realtid.
 grep söker efter ett specifikt mönster i en fil (eller filer) och visas i utgångsledningar som innehåller detta mönster.
 
 
-addgroup lägger till en group.
-
 su låter dig ändra användaridentitet.
 
 usermod används av admin för att ändra en användares konto inställningar.
