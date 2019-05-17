@@ -7,8 +7,8 @@ ls -la =lista format inklusive dolda filer.
 
 ls -LRa =gör en snabbsökning av en katalog och dess underkataloger.
 
-
 cd =byta katalog.
+
 
 passwd =ändra lösenord för användare.
 
@@ -34,34 +34,39 @@ df =visar filsystemet diskutrymme i produktionen.
 
 fg =återupptar det senaste arbetet.
 
-bg sätta jobbet i bakgrunden.
+bg =sätta jobbet i bakgrunden.
 
-job visar alla pågående jobb.
+job =visar alla pågående jobb.
 
 nano är i grunden ett filter för sökning via text en skärm i taget.
 
-sudo kan en tillåten användare köra ett kommando som en annan användare.
+sudo =kan en tillåten användare köra ett kommando som en annan användare.
 
 apt är ett verktyg för att använda apt pakethanteringssystemet installera, uppgradera och ta bort samt utföra hanteringsfunktioner i systemets programvarupaket.
 apt-get utför installationer, paket sökningar, uppdateringar.
 
-top visar en lista över Linux processer.
+top =visar en lista över Linux processer.
 
-kill hjälper användaren att döda en process genom att skicka TERM signal till det.
-killall kommandot kan du döda en process med namn.
 
-uptime berättar hur länge systemet har varit igång.
+kill =hjälper användaren att döda en process genom att skicka TERM signal till det.
 
-ln används för att skapa länkar mellan filer.
-ln -s skapa symboliska länkar istället för hårda länkar.
+killall =kommandot kan du döda en process med namn.
+
+
+ln =används för att skapa länkar mellan filer.
+
+ln -s =skapa symboliska länkar istället för hårda länkar.
+
+
+uptime =berättar hur länge systemet har varit igång.
 
 man låter dig komma åt referenshandboken för kommandon, program / verktyg, samt funktioner.
 
 mount montera filsystemet som finns på en enhet till en stor trädstruktur.
 
-ifconfig ger dig möjligheten att konfigurera nätverksgränssnitt.
+ifconfig =ger dig möjligheten att konfigurera nätverksgränssnitt.
 
-dhclient konfigurerar ett eller flera nätverksgränssnitt.
+dhclient =konfigurerar ett eller flera nätverksgränssnitt.
 
 tasksel klumpar ihop olika paket och installerar dom samtidigt.
 
@@ -71,7 +76,7 @@ htop är ett verktyg som gör att du kan övervaka systemet i realtid.
 
 grep söker efter ett specifikt mönster i en fil (eller filer) och visas i utgångsledningar som innehåller detta mönster.
 
-adduser lägger till en användare.
+
 addgroup lägger till en group.
 
 su låter dig ändra användaridentitet.
