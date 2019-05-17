@@ -1,5 +1,6 @@
 shutdownlåter användaren stänga av systemet på ett säkert sätt.
 
+
 ls =visar innehållet i en katalog i produktionen.
 
 ls -la =lista format inklusive dolda filer.
@@ -17,15 +18,15 @@ cat =visa en fils innehåll i terminalfönstret.
 
 echo =flytta data i text till en fil.
 
-history visar alla kommandon som du har använt.
+history =visar alla kommandon som du har använt.
 
-mkdir skapa kataloger.
+mkdir =skapa kataloger.
 
-cp Den cp kommando används för att kopiera filer och kataloger.
+cp =används för att kopiera filer och kataloger.
 
-mv flytta en fil från en katalog till en annan, eller byta namn på den.
+mv =flytta en fil från en katalog till en annan, eller byta namn på den.
 
-rm kan du ta bort filer och / eller kataloger.
+rm =kan du ta bort filer eller kataloger.
 
 find låter dig söka efter filer i en katalog samt dess underkataloger.
 
