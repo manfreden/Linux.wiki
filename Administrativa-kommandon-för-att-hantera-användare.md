@@ -2,7 +2,7 @@ adduser - skapa en användare och namnge.
 
 addgroup - gruppnamn skapa en grupp.
 
-deluser - namn raderar användare som du namngett.
+deluser namn - raderar användare som du namngett.
 
 grup - visar alla grupper.
 
