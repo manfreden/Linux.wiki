@@ -14,4 +14,6 @@ su låter dig ändra användaridentitet.
 
 usermod =modifiera/hantering användare och grupper.
 
+passwd =ändra lösenord för användare.
+
 --help 
