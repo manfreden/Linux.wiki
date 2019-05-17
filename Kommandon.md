@@ -1,12 +1,12 @@
 shutdownlåter användaren stänga av systemet på ett säkert sätt.
 
-ls De ls innehållet i en katalog i produktionen.
-ls -la lista format inklusive dolda filer.
-ls -LRa gör en snabbsökning av en katalog och dess underkataloger.
+ls =visar innehållet i en katalog i produktionen.
+ls -la =lista format inklusive dolda filer.
+ls -LRa =gör en snabbsökning av en katalog och dess underkataloger.
 
-cd byta katalog.
+cd =byta katalog.
 
-passwd ändra lösenord för användare.
+passwd =ändra lösenord för användare.
 
 more visa en fils innehåll i ett rullbart fönster.
 
