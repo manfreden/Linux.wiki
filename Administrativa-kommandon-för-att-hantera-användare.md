@@ -10,6 +10,8 @@ shadow =visar alla lösenord krypterade.
 
 skei =mapp som fungerar som en mall för alla användare.
 
+su låter dig ändra användaridentitet.
+
 usermod =modifiera/hantering användare och grupper.
 
 --help 
