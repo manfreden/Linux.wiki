@@ -1,18 +1,21 @@
 shutdownlåter användaren stänga av systemet på ett säkert sätt.
 
 ls =visar innehållet i en katalog i produktionen.
+
 ls -la =lista format inklusive dolda filer.
+
 ls -LRa =gör en snabbsökning av en katalog och dess underkataloger.
+
 
 cd =byta katalog.
 
 passwd =ändra lösenord för användare.
 
-more visa en fils innehåll i ett rullbart fönster.
+more =visa en fils innehåll i ett rullbart fönster.
 
-cat visa en fils innehåll i terminalfönstret.
+cat =visa en fils innehåll i terminalfönstret.
 
-echo flytta data i text till en fil.
+echo =flytta data i text till en fil.
 
 history visar alla kommandon som du har använt.
 
