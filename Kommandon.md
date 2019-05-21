@@ -40,9 +40,10 @@ job =visar alla pågående jobb.
 
 nano är i grunden ett filter för sökning via text en skärm i taget.
 
-sudo =kan en tillåten användare köra ett kommando som en annan användare.
+sudo kan en tillåten användare köra ett kommando som en annan användare.
 
-apt är ett verktyg för att använda apt pakethanteringssystemet installera, uppgradera och ta bort samt utföra hanteringsfunktioner i systemets programvarupaket.
+apt Är ett verktyg som gör att man kan uppdatera, installera och söka paket.
+
 apt-get utför installationer, paket sökningar, uppdateringar.
 
 top =visar en lista över Linux processer.
@@ -53,9 +54,9 @@ kill =hjälper användaren att döda en process genom att skicka TERM signal til
 killall =kommandot kan du döda en process med namn.
 
 
-ln =används för att skapa länkar mellan filer.
+ln används för att skapa länkar mellan filer.
 
-ln -s =skapa symboliska länkar istället för hårda länkar.
+ln -s skapa symboliska länkar istället för hårda länkar.
 
 
 uptime =berättar hur länge systemet har varit igång.
@@ -75,7 +76,6 @@ lynx är en informationsbrowser för www .
 htop är ett verktyg som gör att du kan övervaka systemet i realtid.
 
 grep söker efter ett specifikt mönster i en fil (eller filer) och visas i utgångsledningar som innehåller detta mönster.
-
 
 su låter dig ändra användaridentitet.
 
