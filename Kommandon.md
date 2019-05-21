@@ -1,6 +1,5 @@
 shutdownlåter användaren stänga av systemet på ett säkert sätt.
 
-
 ls =visar innehållet i en katalog i produktionen.
 
 ls -la =lista format inklusive dolda filer.
@@ -8,7 +7,6 @@ ls -la =lista format inklusive dolda filer.
 ls -LRa =gör en snabbsökning av en katalog och dess underkataloger.
 
 cd =byta katalog.
-
 
 passwd =ändra lösenord för användare.
 
@@ -48,20 +46,17 @@ apt-get utför installationer, paket sökningar, uppdateringar.
 
 top =visar en lista över Linux processer.
 
-
 kill =hjälper användaren att döda en process genom att skicka TERM signal till det.
 
 killall =kommandot kan du döda en process med namn.
-
 
 ln används för att skapa länkar mellan filer.
 
 ln -s skapa symboliska länkar istället för hårda länkar.
 
-
 uptime =berättar hur länge systemet har varit igång.
 
-man låter dig komma åt referenshandboken för kommandon, program / verktyg, samt funktioner.
+man =låter dig komma åt referenshandboken för kommandon, program / verktyg, samt funktioner.
 
 mount montera filsystemet som finns på en enhet till en stor trädstruktur.
 
@@ -71,7 +66,7 @@ dhclient =konfigurerar ett eller flera nätverksgränssnitt.
 
 tasksel klumpar ihop olika paket och installerar dom samtidigt.
 
-lynx är en informationsbrowser för www .
+lynx är en informationsbrowser för www.
 
 htop är ett verktyg som gör att du kan övervaka systemet i realtid.
 
